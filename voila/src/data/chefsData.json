@@ -1,0 +1,118 @@
+[
+  {
+    "id": 1,
+    "name": "Nonna Teresa",
+    "bio": "Esperta di cucina napoletana con anni di esperienza nella preparazione di piatti tradizionali.",
+    "image_profilo": "https://images.unsplash.com/photo-1498757581981-8ddb3c0b9b07?w=800&auto=format&fit=crop",
+    "rating": 4.3,
+    "reviews": 200,
+    "category": "Cucina Napoletana",
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&auto=format&fit=crop",
+    "address": "Via Napoli 12",
+    "zone": "Napoli",
+    "recipes": [
+      {
+        "title": "Lasagna",
+        "image": "/demo/Lasagna.jpg",
+        "video": "https://www.youtube.com/embed/NpEaa2P7qZI",
+        "description": "Deliziosa lasagna tradizionale con ragù e besciamella."
+      },
+      {
+        "title": "Pizza Margherita",
+        "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&auto=format&fit=crop",
+        "description": "Pizza napoletana con pomodoro, mozzarella e basilico."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Chef Paolo",
+    "bio": "Specializzato nei primi piatti italiani, con un tocco creativo.",
+    "image_profilo": "https://randomuser.me/api/portraits/men/32.jpg",
+    "rating": 4.7,
+    "reviews": 150,
+    "category": "Primi Piatti",
+    "image": "/demo/Pasta.jpg",
+    "address": "Corso Milano 20",
+    "zone": "Milano",
+    "recipes": [
+      {
+        "title": "Farfalle al pesto e pomodorini",
+        "image": "/demo/Pasta.jpg",
+        "description": "Farfalle con pesto genovese e pomodorini freschi."
+      },
+      {
+        "title": "Risotto alle verdure",
+        "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&auto=format&fit=crop",
+        "description": "Risotto cremoso con verdure di stagione e limone."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Lucia",
+    "bio": "Chef specializzata in piatti vegetariani e vegani.",
+    "image_profilo": "https://randomuser.me/api/portraits/women/44.jpg",
+    "rating": 4.1,
+    "reviews": 120,
+    "category": "Vegetariano",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&auto=format&fit=crop",
+    "address": "Piazza Firenze 8",
+    "zone": "Firenze",
+    "recipes": [
+      {
+        "title": "Insalata di Quinoa",
+        "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&auto=format&fit=crop",
+        "description": "Quinoa, avocado, ceci e verdure croccanti."
+      },
+      {
+        "title": "Burger di Ceci",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&auto=format&fit=crop",
+        "description": "Burger vegetale di ceci con salse fatte in casa."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Marco Rossi",
+    "bio": "Appassionato di cucina regionale, con un focus sui piatti della tradizione italiana.",
+    "image_profilo": "https://randomuser.me/api/portraits/men/75.jpg",
+    "rating": 4.5,
+    "reviews": 90,
+    "category": "Cucina Regionale",
+    "image": "https://images.unsplash.com/photo-1543353071-10c8ba85a904?w=800&auto=format&fit=crop",
+    "address": "Via Roma 45",
+    "zone": "Roma",
+    "recipes": [
+      {
+        "title": "Polpette al ragù",
+        "image": "/demo/Polpette.jpg",
+        "description": "Polpette della domenica cotte lentamente nel ragù."
+      },
+      {
+        "title": "Polpette con rucola",
+        "image": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=800&auto=format&fit=crop",
+        "description": "Polpette al forno servite su un letto di rucola."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Anna Bianchi",
+    "bio": "Esperta in pasticceria italiana, dai classici ai dolci moderni.",
+    "image_profilo": "https://randomuser.me/api/portraits/women/68.jpg",
+    "rating": 4.8,
+    "reviews": 300,
+    "category": "Pasticceria",
+    "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800&auto=format&fit=crop",
+    "address": "Via Torino 15",
+    "zone": "Torino",
+    "recipes": [
+      {
+        "title": "Ciambelle glassate",
+        "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800&auto=format&fit=crop",
+        "description": "Ciambelle soffici con glassa al cioccolato e codette."
+      }
+    ]
+  }
+]
